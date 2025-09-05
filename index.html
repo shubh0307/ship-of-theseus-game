@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ship of Theseus - A Philosophical Game</title>
+    <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Ship of Theseus</h1>
+            <p class="subtitle">A Philosophical Puzzle Game</p>
+        </header>
+        
+        <main>
+            <div class="game-board">
+                <div class="ship-container">
+                    <h2>Your Ship</h2>
+                    <div id="ship" class="ship">
+                        <!-- Ship parts will be dynamically generated -->
+                    </div>
+                    <div class="ship-stats">
+                        <p>Original parts: <span id="original-count">10</span></p>
+                        <p>Replaced parts: <span id="replaced-count">0</span></p>
+                        <p>Ship identity: <span id="identity-status">Original</span></p>
+                    </div>
+                </div>
+                
+                <div class="replacement-parts">
+                    <h2>Replacement Parts</h2>
+                    <div id="parts-inventory">
+                        <!-- Available replacement parts -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="game-controls">
+                <button id="auto-replace" class="btn">Auto Replace Worn Parts</button>
+                <button id="reset-game" class="btn secondary">Reset Ship</button>
+            </div>
+            
+            <div class="philosophy-panel">
+                <h3>The Philosophical Question</h3>
+                <p>As you replace parts of your ship, consider: At what point does it stop being the original ship?</p>
+                <div id="philosophy-tracker">
+                    <p class="question">Is this still the same ship? <span id="current-verdict">Yes</span></p>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="src/main.js"></script>
+</body>
+</html>
